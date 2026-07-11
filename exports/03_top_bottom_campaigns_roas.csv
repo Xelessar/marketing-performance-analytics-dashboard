@@ -1,0 +1,21 @@
+campaign_id,campaign_name,platform,market,campaign_type,cost_usd,conversions,revenue_usd,roas,segment
+CMP-0014,UN-Display-Offer-0014,Microsoft Advertising,United States,Display,247840.33,10878,1260227.95,5.08,Top 10
+CMP-0046,UN-Shopping-Fall-0046,Google Ads,United States,Shopping,108753.15,4555,523452.18,4.81,Top 10
+CMP-0001,UN-Video-Purpose-0001,Google Ads,United Kingdom,Video,432621.29,19122,1917628.28,4.43,Top 10
+CMP-0022,UN-Video-Early-0022,Google Ads,United Kingdom,Video,359726.68,15682,1550643.13,4.31,Top 10
+CMP-0006,GE-Social-Election-0006,Microsoft Advertising,Germany,Social,235432.97,10731,1010578.25,4.29,Top 10
+CMP-0048,UN-Shopping-Dinner-0048,Microsoft Advertising,United Kingdom,Shopping,322773.78,13860,1386005.81,4.29,Top 10
+CMP-0054,GE-Display-Bill-0054,Microsoft Advertising,Germany,Display,305506.43,13620,1290417.86,4.22,Top 10
+CMP-0013,UN-Display-Wait-0013,Microsoft Advertising,United Kingdom,Display,179580.35,7531,753721.44,4.2,Top 10
+CMP-0004,GE-Search-Site-0004,Microsoft Advertising,Germany,Search,238743.61,10631,999805.27,4.19,Top 10
+CMP-0045,GE-Video-Grow-0045,Google Ads,Germany,Video,170117.35,7427,705634.83,4.15,Top 10
+CMP-0005,PO-Search-Face-0005,TikTok Ads,Poland,Search,330718.34,8852,509224.48,1.54,Bottom 10
+CMP-0032,TU-Shopping-Kind-0032,Meta,Turkey,Shopping,397205.95,12321,575816.07,1.45,Bottom 10
+CMP-0058,TU-Shopping-Pm-0058,Meta,Turkey,Shopping,249760.08,7461,350966.55,1.41,Bottom 10
+CMP-0030,TU-Display-Science-0030,Meta,Turkey,Display,52540.15,1545,73451.08,1.4,Bottom 10
+CMP-0024,TU-Search-Play-0024,Meta,Turkey,Search,79258.96,2268,106780.63,1.35,Bottom 10
+CMP-0026,TU-Video-Option-0026,Meta,Turkey,Video,326342.6,9387,440420.12,1.35,Bottom 10
+CMP-0038,TU-Display-True-0038,TikTok Ads,Turkey,Display,168101.67,4830,227236.94,1.35,Bottom 10
+CMP-0055,TU-Search-Her-0055,Meta,Turkey,Search,253950.27,7249,343137.43,1.35,Bottom 10
+CMP-0002,TU-Video-Brother-0002,Meta,Turkey,Video,69596.74,1963,92424.99,1.33,Bottom 10
+CMP-0044,TU-Search-Knowledge-0044,Meta,Turkey,Search,453592.92,12777,604699.81,1.33,Bottom 10

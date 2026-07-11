@@ -1,0 +1,61 @@
+campaign_id,campaign_name,platform,market,campaign_type,monthly_budget_usd
+CMP-0001,UN-Video-Purpose-0001,Google Ads,United Kingdom,Video,34626.72
+CMP-0002,TU-Video-Brother-0002,Meta,Turkey,Video,5578.74
+CMP-0003,UN-Video-Ago-0003,TikTok Ads,United States,Video,31870.44
+CMP-0004,GE-Search-Site-0004,Microsoft Advertising,Germany,Search,19114.67
+CMP-0005,PO-Search-Face-0005,TikTok Ads,Poland,Search,26466.87
+CMP-0006,GE-Social-Election-0006,Microsoft Advertising,Germany,Social,18849.74
+CMP-0007,PO-Search-Dog-0007,Meta,Poland,Search,4425.06
+CMP-0008,UN-Social-Chair-0008,TikTok Ads,United States,Social,26003.25
+CMP-0009,UN-Video-Since-0009,Google Ads,United Kingdom,Video,38886.52
+CMP-0010,GE-Social-Blue-0010,Meta,Germany,Social,31578.57
+CMP-0011,TU-Display-Require-0011,Microsoft Advertising,Turkey,Display,3664.54
+CMP-0012,GE-Search-Sit-0012,Meta,Germany,Search,27955.86
+CMP-0013,UN-Display-Wait-0013,Microsoft Advertising,United Kingdom,Display,14381.36
+CMP-0014,UN-Display-Offer-0014,Microsoft Advertising,United States,Display,19843.12
+CMP-0015,TU-Shopping-Begin-0015,Microsoft Advertising,Turkey,Shopping,20076.79
+CMP-0016,PO-Display-Performance-0016,Google Ads,Poland,Display,27452.93
+CMP-0017,GE-Search-Knowledge-0017,Microsoft Advertising,Germany,Search,28610.07
+CMP-0018,TU-Display-Almost-0018,Microsoft Advertising,Turkey,Display,33625.87
+CMP-0019,UN-Social-All-0019,Meta,United States,Social,12956.47
+CMP-0020,PO-Video-Better-0020,Meta,Poland,Video,7310.59
+CMP-0021,TU-Social-Discover-0021,Microsoft Advertising,Turkey,Social,31903.13
+CMP-0022,UN-Video-Early-0022,Google Ads,United Kingdom,Video,28796.28
+CMP-0023,UN-Shopping-Mouth-0023,Meta,United Kingdom,Shopping,23612.17
+CMP-0024,TU-Search-Play-0024,Meta,Turkey,Search,6352.14
+CMP-0025,UN-Video-Agreement-0025,Meta,United Kingdom,Video,23478.97
+CMP-0026,TU-Video-Option-0026,Meta,Turkey,Video,26119.3
+CMP-0027,GE-Search-Decide-0027,TikTok Ads,Germany,Search,13550.1
+CMP-0028,UN-Search-Sense-0028,TikTok Ads,United Kingdom,Search,18595.26
+CMP-0029,PO-Display-Rate-0029,Microsoft Advertising,Poland,Display,34429.32
+CMP-0030,TU-Display-Science-0030,Meta,Turkey,Display,4215.5
+CMP-0031,PO-Social-Offer-0031,Microsoft Advertising,Poland,Social,27152.83
+CMP-0032,TU-Shopping-Kind-0032,Meta,Turkey,Shopping,31788.13
+CMP-0033,UN-Shopping-Discussion-0033,Microsoft Advertising,United Kingdom,Shopping,32932.77
+CMP-0034,PO-Search-List-0034,Meta,Poland,Search,2863.06
+CMP-0035,TU-Video-Perform-0035,Google Ads,Turkey,Video,19551.33
+CMP-0036,UN-Search-Fall-0036,TikTok Ads,United Kingdom,Search,21039.7
+CMP-0037,TU-Shopping-Table-0037,Microsoft Advertising,Turkey,Shopping,18953.94
+CMP-0038,TU-Display-True-0038,TikTok Ads,Turkey,Display,13457.46
+CMP-0039,UN-Video-According-0039,TikTok Ads,United Kingdom,Video,5330.7
+CMP-0040,PO-Search-Song-0040,Meta,Poland,Search,38552.11
+CMP-0041,UN-Shopping-Sure-0041,Meta,United States,Shopping,12103.06
+CMP-0042,UN-Social-Collection-0042,TikTok Ads,United Kingdom,Social,31592.53
+CMP-0043,UN-Video-Save-0043,Meta,United Kingdom,Video,12345.18
+CMP-0044,TU-Search-Knowledge-0044,Meta,Turkey,Search,36298.89
+CMP-0045,GE-Video-Grow-0045,Google Ads,Germany,Video,13626.35
+CMP-0046,UN-Shopping-Fall-0046,Google Ads,United States,Shopping,8717.37
+CMP-0047,UN-Search-Clearly-0047,Meta,United States,Search,29339.59
+CMP-0048,UN-Shopping-Dinner-0048,Microsoft Advertising,United Kingdom,Shopping,25837.74
+CMP-0049,GE-Search-Source-0049,Google Ads,Germany,Search,5208.88
+CMP-0050,UN-Shopping-Great-0050,TikTok Ads,United Kingdom,Shopping,3581.34
+CMP-0051,GE-Search-Blue-0051,Google Ads,Germany,Search,7491.92
+CMP-0052,UN-Search-Best-0052,Meta,United Kingdom,Search,24330.49
+CMP-0053,TU-Display-Husband-0053,Microsoft Advertising,Turkey,Display,24080.32
+CMP-0054,GE-Display-Bill-0054,Microsoft Advertising,Germany,Display,24454.79
+CMP-0055,TU-Search-Her-0055,Meta,Turkey,Search,20327.53
+CMP-0056,GE-Video-Throw-0056,Microsoft Advertising,Germany,Video,5143.74
+CMP-0057,GE-Video-Guy-0057,Meta,Germany,Video,37637.41
+CMP-0058,TU-Shopping-Pm-0058,Meta,Turkey,Shopping,19992.6
+CMP-0059,PO-Social-Everything-0059,Microsoft Advertising,Poland,Social,21785.55
+CMP-0060,UN-Shopping-Surface-0060,Meta,United States,Shopping,2821.26
