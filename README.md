@@ -76,7 +76,7 @@ The CSVs in `exports/` are structured as flat, dashboard-ready tables
 to **Looker Studio** via Google Sheets or file upload, with no further
 transformation needed.
 
-*Dashboard link: [to be added once published]*
+**Live dashboard:** https://datastudio.google.com/u/0/reporting/8967f2d7-ce5c-47ee-a0b4-a170ae68c41a/page/Lme3F
 
 ## Tools & Technologies
 
